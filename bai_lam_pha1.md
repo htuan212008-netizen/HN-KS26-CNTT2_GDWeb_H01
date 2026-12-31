@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:** Hồ Anh Tuấn
 - **Lớp:** CNTT2
-- **Link repository:** https://github.com/htuan212008-netizen/HN-KS26-CNTT2_GDWeb_H01
+- **Link repository:**
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
