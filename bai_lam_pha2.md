@@ -9,6 +9,7 @@
 ```
 https://chatgpt.com/share/e/6b35c2ab-0410-83ee-8761-08ea909d5c33
 https://chatgpt.com/share/e/6b35c347-668c-83ee-80a7-8685b7e12e5b
+https://chatgpt.com/share/e/6b35c471-21e4-83ee-8b22-84f16d8bf658
 ```
 
 ## 4.7. Responsive mobile-first
